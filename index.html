@@ -1,10 +1,129 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<title>Documento sin título</title>
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Imágenes</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
 <body>
+    <style>
+        .card{
+            transition: transform 0.03s ease, shadow 0.03s ease;
+            border: none;
+        }
+        .card:hover{
+            transform: translateY(-10px);
+            box_shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+        }
+        .card-img-top{
+            height: 400px;
+            object-fit: cover;
+        }
+    </style>
+    <header class="bg-light py-5 border-bottom">
+        <div class="dcontainer text-center">
+            <h1 class="display-4 fw.bold">Sabrina en...</h1>
+            <p class="lead text-muted">sabrina te amo - 4to Diseño Gráfico</p>
+        </div>
+    </header>
+    
+    <main class="container my-5">
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://media.tenor.com/rt23AR7cgwUAAAAC/sabrina-carpenter-sabrina-carpenter-snl.gif" class="card-img-top" alt="Diseño UI">
+                    <div class="card-body">
+                        <h5 class="card-tittle fw-bold">Sabrina en SNL</h5>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://64.media.tumblr.com/fe20898ba43ddd04a97db8bcca884294/fdae70078e46e9f6-bd/s540x810/6aebdc4ced01f5efd5d28c94c89ec445fdccac40.gifv" class="card-img-top" alt="Diseño UI">
+                    <div class="card-body">
+                        <h5 class="card-tittle fw-bold">Sabrina en coachella en su ultima canción tears</h5>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUydW1jcWZ2NWo4YXdiYWF3enRiZHJvN2w3eWd4bmZxc3Z4OHVsMTZ0YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xtXvNQmp0RXwWpIDEY/200.gif" class="card-img-top" alt="Diseño UI">
+                    <div class="card-body">
+                        <h5 class="card-tittle fw-bold">Sabrina en su pose para la canción juno en su tour</h5>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://i.pinimg.com/originals/d4/df/09/d4df095031ed32f8ac8a6a98adf939cb.gif" class="card-img-top" alt="Diseño UI">
+                    <div class="card-body">
+                        <h5 class="card-tittle fw-bold">Sabrina en un video promocional para su álbum</h5>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://64.media.tumblr.com/ecd692232651fc35983e4bfeb8cda313/23d96132e4bbd6df-97/s540x810/3ebde74d689f6837c2f3a20ecd5f5d6917717756.gif" class="card-img-top" alt="Diseño UI">
+                    <div class="card-body">
+                        <h5 class="card-tittle fw-bold">Sabrina en Coachella, outfit para la canción juno</h5>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://i.pinimg.com/originals/2b/b4/b4/2bb4b4c29665529c9c56fc37eaa301f1.gif" class="card-img-top" alt="Diseño UI">
+                    <div class="card-body">
+                        <h5 class="card-tittle fw-bold">Sabrina en intro de su tour</h5>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://64.media.tumblr.com/6da45e81915e5721bbd6d97a8f10390a/490b1fcdad5a5233-22/s400x600/ebee853c4449768d84c8bf043f9fc437ebf040a4.gif" class="card-img-top" alt="Diseño UI">
+                    <div class="card-body">
+                        <h5 class="card-tittle fw-bold">Sabrina en su presentación de los grammys 67</h5>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://64.media.tumblr.com/c7519922270c95232aab0bf03ddb09bb/5924e616e23de196-96/s540x810/697fbf4f52f7bc3d56c78f0cab1a053e184b5a84.gifv" class="card-img-top" alt="Diseño UI">
+                    <div class="card-body">
+                        <h5 class="card-tittle fw-bold">Sabrina en coachella presentando my man on his willpower</h5>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://media3.giphy.com/media/JjaSoL4p6WnUhObz3C/giphy.gif" class="card-img-top" alt="Diseño UI">
+                    <div class="card-body">
+                        <h5 class="card-tittle fw-bold">Sabrina en su presentación de SNL, manchild</h5>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
